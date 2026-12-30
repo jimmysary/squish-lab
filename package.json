@@ -11,7 +11,7 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "pages": "pnpm build && gh-pages -d dist -b gh-pages --dotfiles",
+    "pages": "vite build && gh-pages -d dist -b gh-pages --dotfiles",
     "test": "node tools/e2e.mjs"
   },
   "dependencies": {

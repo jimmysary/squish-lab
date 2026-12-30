@@ -64,7 +64,7 @@ pnpm preview    # http://localhost:4173
 更新线上站点：
 
 ```bash
-pnpm pages     # = pnpm build && gh-pages -d dist -b gh-pages --dotfiles
+pnpm pages     # = vite build && gh-pages -d dist -b gh-pages --dotfiles
 ```
 
 想部署到自己的账号：新建一个空仓库 → 把 `main` 推上去 → 运行 `pnpm pages` → 在仓库 **Settings → Pages** 把 Source 选为 **Deploy from a branch**，分支选 `gh-pages`、目录选 `/ (root)`，保存即可。
