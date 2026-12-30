@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+tools/audio/node_modules/
+tools/audio/_work/
+test-results/

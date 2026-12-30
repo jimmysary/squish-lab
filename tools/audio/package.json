@@ -1,0 +1,10 @@
+{
+  "name": "poplab-squish-audio-tools",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Local music rendering tooling for Poplab Squish",
+  "type": "module",
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0"
+  }
+}

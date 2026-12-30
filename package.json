@@ -1,0 +1,25 @@
+{
+  "name": "poplab-squish",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "捏爆研究所 — 可以在微信里打开的 3D 解压小游戏",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "pages": "pnpm build && gh-pages -d dist -b gh-pages --dotfiles",
+    "test": "node tools/e2e.mjs"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "playwright-core": "^1.55.0",
+    "vite": "^7.1.0"
+  }
+}
